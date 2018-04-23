@@ -46,13 +46,19 @@ note the **client ID and secret**, then come back to this page.
 
     ![Consent screen allow](https://developers.google.com/ads/images/oauth2-consent-allow.png)
 
-1.  An authorization code will be shown to you. Copy and paste the verification
-    code into the console where you're running the example and press enter.
+1.  An authorization code will be shown to you. 
 
     ![Authorization code](https://developers.google.com/ads/images/oauth2-authorization-code.png)
 
-    The example will complete and display the properties you'll need to
-    configure the client library.
+    Copy and paste the verification code into the console where you're running the
+    example and press enter. The example will complete and display your refresh token and
+    some instructions, followed by the properties you'll need to configure the client library:
 
+        #Mon Apr 23 09:07:51 EDT 2018
+        api.googleads.refreshToken=1/Yw.........................................
+        api.googleads.clientId=...........-.................................apps.googleusercontent.com
+        api.googleads.developerToken=INSERT_DEVELOPER_TOKEN_HERE
+        api.googleads.clientSecret=........................
 
-1.  Copy the refresh token into your `ads.properties` file.
+1.  Copy the lines from the date comment `#` to the end of the output into your `ads.properties`
+    file. For the easiest setup, place the `ads.properties` file in your home directory.
