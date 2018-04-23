@@ -61,4 +61,8 @@ note the **client ID and secret**, then come back to this page.
         api.googleads.clientSecret=........................
 
 1.  Copy the lines from the date comment `#` to the end of the output into your `ads.properties`
-    file. For the easiest setup, place the `ads.properties` file in your home directory.
+    file.
+
+    Replace `INSERT_DEVELOPER_TOKEN_HERE` with your developer token.
+
+    For the easiest setup, place the `ads.properties` file in your home directory.
