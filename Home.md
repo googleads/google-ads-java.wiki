@@ -7,7 +7,6 @@ For help with your OAuth credentials, choose one of the following guides:
 * [API access on behalf of your clients (web flow)](/googleads/google-ads-java/wiki/OAuth-Web-Application-Flow)
 * [API access using your own credentials (installed application flow)](/googleads/google-ads-java/wiki/OAuth-Installed-Application-Flow)
 
-:soon: Other useful links:
+Other useful links:
 
 *   [Releases](/googleads/google-ads-java/releases)
-*   [JavaDoc](http://googleads.github.io/google-ads-java)
