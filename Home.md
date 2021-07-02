@@ -1,7 +1,6 @@
 Welcome to the google-ads-java wiki!
 
-As a first step, check out the
-[README](/googleads/google-ads-java/blob/master/README.md).
+Documentation for the client library is available [here](https://developers.google.com/google-ads/api/docs/client-libs/java).
 
 For help with your OAuth credentials, choose one of the following guides:
 * [API access on behalf of your clients (web flow)](/googleads/google-ads-java/wiki/OAuth-Web-Application-Flow)
